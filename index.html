@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Vishal's Personal Portfolio – B.Tech. Information Technology Student | Java, Python, Web Developer" />
+    <title>Vishal | IT Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ─── NAVBAR ─────────────────────────────────────────── -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="brand-logo">VS</span><span class="brand-dot"></span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#certifications" class="nav-link">Certs</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ─── HERO ──────────────────────────────────────────── -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="circle c1"></div>
+            <div class="circle c2"></div>
+            <div class="circle c3"></div>
+            <canvas id="particles"></canvas>
+        </div>
+        <div class="hero-content">
+            <p class="hero-greeting fade-up delay-1"> Hello, I'm</p>
+            <h1 class="hero-name fade-up delay-2">Vishal</h1>
+            <div class="hero-tagline fade-up delay-3">
+                <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+            </div>
+            <p class="hero-sub fade-up delay-4">B.Tech. Information Technology Student · SoftwareDeveloper</p>
+            <div class="hero-actions fade-up delay-5">
+                <a href="left resume (final 2).pdf" download class="btn btn-primary">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+            <div class="hero-scroll-hint fade-up delay-6">
+                <div class="scroll-mouse">
+                    <div class="scroll-dot"></div>
+                </div>
+                <span>Scroll down</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── ABOUT ──────────────────────────────────────────── -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Who am I?</span>
+                <h2 class="section-title">About <span class="accent">Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-avatar reveal">
+                    <div style="width: 220px; height: 220px; border-radius: 50%; overflow: hidden;
+                                border: 4px solid var(--accent);
+                                box-shadow: 0 0 0 7px rgba(59,130,246,.15), 0 10px 36px rgba(59,130,246,.22);
+                                margin: 0 auto 28px;">
+                        <img src="IMG_20260205_130548.jpg.jpeg"
+                            style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block;"
+                            alt="Vishal Profile Photo">
+                    </div>
+                    <div class="about-stats"
+                        style="display: flex; flex-wrap: nowrap; justify-content: center; gap: 10px;">
+                        <div class="stat" style="min-width: 70px; padding: 12px 14px;"><span
+                                class="stat-num">2+</span><span class="stat-label">Years Coding</span>
+                        </div>
+                        <div class="stat" style="min-width: 70px; padding: 12px 14px;"><span
+                                class="stat-num">10+</span><span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat" style="min-width: 70px; padding: 12px 14px;"><span
+                                class="stat-num">10+</span><span class="stat-label">Certifications</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text reveal">
+                    <p>I'm a final-year <strong>B.Tech. Information Technology</strong> student with a passion for
+                        building
+                        clean, efficient, and user-friendly software. My journey started with curiosity about how things
+                        work on the web, and it quickly grew into a deep love for full-stack development.</p>
+                    <p>I enjoy working with <strong>Java</strong>, <strong>Python</strong>, and modern web technologies.
+                        I have hands-on experience with databases like <strong>MySQL</strong>, front-end frameworks like
+                        <strong>AngularJS</strong>, and I'm always excited to learn something new.
+                    </p>
+                    <p>Outside of academics, I actively participate in hackathons, contribute to open-source projects,
+                        and continuously improve my problem-solving skills on competitive programming platforms.</p>
+                    <div class="about-badges">
+                        <span class="badge"><i class="fas fa-map-marker-alt"></i> India</span>
+                        <span class="badge"><i class="fas fa-graduation-cap"></i> B.Tech. IT – 2027</span>
+                        <span class="badge"><i class="fas fa-briefcase"></i> Open to Opportunities</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── SKILLS ─────────────────────────────────────────── -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">What I know</span>
+                <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+            </div>
+            <!-- Tab Filters -->
+            <div class="skill-tabs reveal">
+                <button class="skill-tab active" data-filter="all">All</button>
+                <button class="skill-tab" data-filter="lang">Languages</button>
+                <button class="skill-tab" data-filter="web">Web</button>
+                <button class="skill-tab" data-filter="tools">Tools</button>
+            </div>
+
+            <!-- Icon Card Grid -->
+            <div class="skill-grid reveal">
+
+                <!-- Languages -->
+                <div class="sk-card" data-cat="lang" style="--clr:#f89820">
+                    <div class="sk-icon-wrap"><i class="fab fa-java sk-icon"></i></div>
+                    <span class="sk-name">Java</span>
+
+                </div>
+
+                <div class="sk-card" data-cat="lang" style="--clr:#3776ab">
+                    <div class="sk-icon-wrap"><i class="fab fa-python sk-icon"></i></div>
+                    <span class="sk-name">Python</span>
+
+                </div>
+
+                <div class="sk-card" data-cat="lang" style="--clr:#60a5fa">
+                    <div class="sk-icon-wrap"><i class="fas fa-database sk-icon"></i></div>
+                    <span class="sk-name">SQL</span>
+
+                </div>
+
+                <div class="sk-card" data-cat="lang" style="--clr:#f7df1e">
+                    <div class="sk-icon-wrap"><i class="fab fa-js-square sk-icon"></i></div>
+                    <span class="sk-name">JavaScript</span>
+
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="sk-card" data-cat="web" style="--clr:#e34f26">
+                    <div class="sk-icon-wrap"><i class="fab fa-html5 sk-icon"></i></div>
+                    <span class="sk-name">HTML5</span>
+
+                </div>
+
+                <div class="sk-card" data-cat="web" style="--clr:#1572b6">
+                    <div class="sk-icon-wrap"><i class="fab fa-css3-alt sk-icon"></i></div>
+                    <span class="sk-name">CSS3</span>
+
+                </div>
+
+                <div class="sk-card" data-cat="web" style="--clr:#dd0031">
+                    <div class="sk-icon-wrap"><i class="fab fa-angular sk-icon"></i></div>
+                    <span class="sk-name">AngularJS</span>
+
+                </div>
+
+                <!-- Tools & Databases -->
+                <div class="sk-card" data-cat="tools" style="--clr:#00758f">
+                    <div class="sk-icon-wrap"><i class="fas fa-database sk-icon"></i></div>
+                    <span class="sk-name">MySQL</span>
+
+                </div>
+
+                <div class="sk-card" data-cat="tools" style="--clr:#f05032">
+                    <div class="sk-icon-wrap"><i class="fab fa-git-alt sk-icon"></i></div>
+                    <span class="sk-name">Git</span>
+
+                </div>
+
+                <div class="sk-card" data-cat="tools" style="--clr:#94a3b8">
+                    <div class="sk-icon-wrap"><i class="fab fa-github sk-icon"></i></div>
+                    <span class="sk-name">GitHub</span>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── PROJECTS ───────────────────────────────────────── -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">What I've built</span>
+                <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-shopping-cart project-icon"></i>
+                        </div>
+                        <div class="project-num">01</div>
+                        <h3 class="project-title">E-Commerce Web Application</h3>
+                        <p class="project-desc">A full-stack online shopping platform with user authentication, product
+                            listing, cart management, and order processing. Built with a clean MVC architecture using
+                            Java Servlets and MySQL.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Servlets</span>
+                            <span class="tech-tag">JSP</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="#" class="project-link project-link-live"><i class="fas fa-external-link-alt"></i>
+                                Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-heartbeat project-icon"></i>
+                        </div>
+                        <div class="project-num">02</div>
+                        <h3 class="project-title">Disease Prediction System</h3>
+                        <p class="project-desc">A machine learning-based system that predicts diseases based on symptoms
+                            entered by users. Implemented multiple classification algorithms and compared their accuracy
+                            on medical datasets.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">NumPy</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="#" class="project-link project-link-live"><i class="fas fa-external-link-alt"></i>
+                                Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-tasks project-icon"></i>
+                        </div>
+                        <div class="project-num">03</div>
+                        <h3 class="project-title">Student Management System</h3>
+                        <p class="project-desc">A comprehensive student management portal with CRUD operations for
+                            managing student records, attendance, grades, and reports. Includes role-based access for
+                            admin, teachers, and students.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">AngularJS</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="#" class="project-link project-link-live"><i class="fas fa-external-link-alt"></i>
+                                Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── CERTIFICATIONS ─────────────────────────────────── -->
+    <section class="section certs-section" id="certifications">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">My credentials</span>
+                <h2 class="section-title">Certifi<span class="accent">cations</span></h2>
+            </div>
+            <div class="certs-grid">
+
+                <!-- Oracle Gen AI -->
+                <div class="cert-card reveal" data-cert-href="Screenshot 2026-02-27 103124.png" data-cert-title="Oracle Gen AI Foundations">
+                    <div class="cert-logo cert-logo-oracle">
+                        <svg viewBox="0 0 60 40" width="42" height="28" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="30" cy="20" rx="29" ry="18" fill="none" stroke="#c74634" stroke-width="7" />
+                        </svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Oracle Gen AI Foundations</h4>
+                        <p>Oracle Corporation</p>
+
+                    </div>
+                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
+                    <button class="cert-view-btn" title="View Certificate"><i class="fas fa-eye"></i></button>
+                </div>
+                <div class="cert-card reveal" data-cert-href="Screenshot 2026-02-27 103313.png" data-cert-title="Oracle  AI Foundation">
+                    <div class="cert-logo cert-logo-oracle">
+                        <svg viewBox="0 0 60 40" width="42" height="28" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="30" cy="20" rx="29" ry="18" fill="none" stroke="#c74634" stroke-width="7" />
+                        </svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4> Oracel AI Foundation</h4>
+                        <p>Oracle Corporation</p>
+
+                    </div> 
+                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
+                    <button class="cert-view-btn" title="View Certificate"><i class="fas fa-eye"></i></button>
+                </div>
+
+                <!-- Java -->
+                <div class="cert-card reveal" data-cert-href="Screenshot 2026-02-27 111549.png" data-cert-title="Java Programming">
+                    <div class="cert-logo cert-logo-java"><i class="fab fa-java"></i></div>
+                    <div class="cert-info">
+                        <h4>Java Programming</h4>
+                        <p>Infosys Springboard</p>
+
+                    </div>
+                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
+                    <button class="cert-view-btn" title="View Certificate"><i class="fas fa-eye"></i></button>
+                </div>
+
+                <!-- Data Structures -->
+                <div class="cert-card reveal" data-cert-href="Screenshot 2026-02-27 111509.png" data-cert-title="Data Structures &amp; Algorithms">
+                    <div class="cert-logo cert-logo-dsa"><i class="fas fa-sitemap"></i></div>
+                    <div class="cert-info">
+                        <h4>Data Structures &amp; Algorithms</h4>
+                        <p>Infosys Springboard</p>
+                    </div>
+                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
+                    <button class="cert-view-btn" title="View Certificate"><i class="fas fa-eye"></i></button>
+                </div>
+
+                <!-- AngularJS -->
+                <div class="cert-card reveal" data-cert-href="Screenshot 2026-02-27 104655.png" data-cert-title="AngularJS Certification">
+                    <div class="cert-logo cert-logo-angular"><i class="fab fa-angular"></i></div>
+                    <div class="cert-info">
+                        <h4>AngularJS Certification</h4>
+                        <p>Infosys Springboard</p>
+
+                    </div>
+                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
+                    <button class="cert-view-btn" title="View Certificate"><i class="fas fa-eye"></i></button>
+                </div>
+
+                <!-- NPTEL -->
+                <div class="cert-card reveal" data-cert-href="#"
+                    data-cert-title="NPTEL – Privacy and Security in Online Social Media">
+                    <div class="cert-logo cert-logo-nptel"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="cert-info">
+                        <h4>Privacy &amp; Security in Online Social Media</h4>
+                        <p>NPTEL – IIIT Hyderabad</p>
+                        <span class="cert-year">Jan–Apr 2025</span>
+                    </div>
+                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
+                    <button class="cert-view-btn" title="View Certificate"><i class="fas fa-eye"></i></button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── CERTIFICATE MODAL ──────────────────────────── -->
+    <div class="cert-modal" id="certModal">
+        <div class="cert-modal-overlay" id="certModalOverlay"></div>
+        <div class="cert-modal-box">
+            <div class="cert-modal-header">
+                <span class="cert-modal-title" id="certModalTitle"></span>
+                <button class="cert-modal-close" id="certModalClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cert-modal-body">
+                <img src="" alt="Certificate" id="certModalImg" />
+            </div>
+        </div>
+    </div>
+
+    <!-- ─── CONTACT ────────────────────────────────────────── -->
+    <section class="section contact-section" id="contact" style="text-align: center;">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Let's connect</span>
+                <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+            </div>
+
+            <div class="contact-grid" style="display: flex; justify-content: center;">
+                <div class="contact-info reveal" style="max-width: 600px; width: 100%;">
+
+                    <p class="contact-intro">
+                        I'm currently open to campus placements, internships, and freelance
+                        opportunities. Feel free to reach out — I'd love to chat!
+                    </p>
+
+                    <div class="contact-items"
+                        style="display: flex; flex-direction: column; align-items: center; gap: 30px; margin-top: 30px;">
+
+                        <!-- Email -->
+                        <a href="mailto:srvishal2006@gmail.com"
+                            style="width: 100%; max-width: 400px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px 25px; border-radius: 16px; text-decoration: none; box-sizing: border-box; text-align: center;"
+                            class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-label">EMAIL</span><br>
+                                <span class="contact-value">srvishal2006@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/vishal-s-r-95754a292?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+                            style="width: 100%; max-width: 400px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px 25px; border-radius: 16px; text-decoration: none; box-sizing: border-box; text-align: center;"
+                            class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div>
+                                <span class="contact-label">LINKEDIN</span><br>
+                                <span class="contact-value">linkedin.com/in/vishal</span>
+                            </div>
+                        </a>
+
+                        <!-- GitHub -->
+                        <a href="https://github.com/Vishal-AFK21" target="_blank"
+                            style="width: 100%; max-width: 400px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px 25px; border-radius: 16px; text-decoration: none; box-sizing: border-box; text-align: center;"
+                            class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-github"></i></div>
+                            <div>
+                                <span class="contact-label">GITHUB</span><br>
+                                <span class="contact-value">github.com/Vishal-AFK21</span>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─────────────────────────────────────────── -->
+    <footer class="footer">
+        <div class="container">
+
+            <p class="footer-copy">Designed &amp; Built with <span class="heart"></span> by Vishal &bull; &copy; <span
+                    id="year"></span></p>
+            <div class="footer-socials">
+                <a href="srvishal2006@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/Vishal-AFK21" target="_blank" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
